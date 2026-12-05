@@ -1,0 +1,8 @@
+{
+  "name": "Lantern Shelf",
+  "short_name": "Lantern Shelf",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#1a1a1f",
+  "theme_color": "#1a1a1f"
+}
